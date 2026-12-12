@@ -126,9 +126,9 @@ Context API e React Router.
 <!-- START_DASHBOARD -->
 | métrica | valor |
 |---|---|
-| repositórios públicos | **35** |
+| repositórios públicos | **36** |
 | linguagens principais | ![Python](https://img.shields.io/badge/Python-3776AB&logo=python&logoColor=white?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-00599C&logo=cplusplus&logoColor=white?style=flat-square) ![Cython](https://img.shields.io/badge/Cython-3776AB&logo=python&logoColor=white?style=flat-square) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626&logo=jupyter&logoColor=white?style=flat-square) ![C](https://img.shields.io/badge/C-A8B9CC&logo=c&logoColor=black?style=flat-square) |
-| última atualização | 11/12/2026, 10:31 (Horário de Fortaleza) |
+| última atualização | 12/12/2026, 06:08 (Horário de Fortaleza) |
 <!-- END_DASHBOARD -->
 
 ---
